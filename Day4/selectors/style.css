@@ -1,0 +1,49 @@
+#heading{
+    color: blue;
+    font-size: 30px;
+    background-color:orange;
+    text-align: center;
+}
+#para{
+    color: red;
+    background-color: black;
+    font-size: 28px;
+}
+a[href="https://www.instagram.com/"]{
+    color: gold;
+    font-size: 40px;
+}
+section article div h2{
+    color: orange;
+    font-size: 50px;
+    background-color: rgb(17, 122, 213);
+}
+.box{
+    width: 300px;
+    height: 300px;
+    border: 2px solid black;
+}
+.box:hover{
+    background-color: aqua;
+    border-radius: 50%;
+}
+.percent{
+    width: 80px;
+    height: 200px;
+    background-color: aqua;
+}
+.percent p{
+    font-size: 50%;
+    width: 50%;
+    height: 50%;
+    background-color: black;
+    color: red;
+}
+ul{
+    font-size: 20px;
+    color: red;
+}
+li{
+   /* font-size: 2em;*/
+   font-size: 2rem;
+}
